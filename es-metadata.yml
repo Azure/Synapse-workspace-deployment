@@ -1,0 +1,12 @@
+schemaVersion: 1.0.0
+providers:
+- provider: InventoryAsCode
+  version: 1.0.0
+  metadata:
+    isProduction: true
+    accountableOwners:
+      service: c0ee70d5-102d-438c-8858-795b92dc0f99
+    routing:
+      defaultAreaPath:
+        org: msdata
+        path: A365\Synapse Platform
