@@ -23,7 +23,7 @@
     "@types/q": "^1.5.4",
     "@types/uuid": "^8.3.0",
     "actions-secret-parser": "^1.0.2",
-    "adm-zip": "^0.4.16",
+    "adm-zip": "^0.6.1",
     "azure-pipelines-task-lib": "2.8.0",
     "azure-pipelines-tasks-azure-arm-rest-v2": "1.0.3",
     "chai-as-promised": "^7.1.1",
